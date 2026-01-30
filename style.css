@@ -1,0 +1,1506 @@
+@import url(./reset.css);
+@import url("https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css");
+
+body {
+  font-family: "NanumSquare";
+  font-weight: bold;
+  position: relative;
+}
+
+.iconset {
+  display: inline-block;
+}
+
+/* modal */
+
+.modal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 20;
+}
+
+.modal .modal-popup {
+  width: 360px;
+  height: 325px;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px;
+  background: #fff;
+  border-radius: 20px;
+}
+
+.modal .modal-popup img {
+  width: 320px;
+  height: 250px;
+  border-radius: 20px;
+}
+
+.modal .modal-popup button {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 28px;
+  height: 28px;
+  background: url(./images/ico-layer-close-g.png);
+  overflow: hidden;
+  text-indent: -9999px;
+  border: 0;
+}
+
+.modal .modal-popup .util {
+  position: absolute;
+  bottom: 17px;
+  right: 20px;
+  overflow: hidden;
+  height: 21px;
+  line-height: 16px;
+  padding: 0 0;
+  text-align: right;
+  font-size: 13px;
+  color: #999;
+}
+
+/*header*/
+
+#header {
+  position: absolute;
+  left: 0;
+  right: inherit;
+  width: 100%;
+  z-index: 100;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+#header .container {
+  position: relative;
+  width: 1100px;
+  height: 90px;
+  margin: 0 auto;
+}
+#header .logo a {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  width: 140px;
+  height: 47px;
+  background: url(./images/logo-white_new2.png);
+  font-size: 0;
+}
+
+#header .util-area {
+  width: 100%;
+  position: relative;
+  margin: 0 auto;
+  color: #888;
+  font-size: 0.84em;
+}
+
+#header .util-area .left-link {
+  position: absolute;
+  left: 0;
+  top: 17px;
+}
+
+#header .util-area .right-link {
+  position: absolute;
+  right: 0;
+  top: 17px;
+}
+
+#header .util-area .left-link a {
+  float: left;
+  margin-right: 20px;
+}
+
+#header .util-area .right-link a {
+  float: left;
+  margin-left: 20px;
+}
+
+#header .util-area .left-link a:hover,
+#header .util-area .right-link a:hover {
+  text-decoration: underline;
+}
+
+#header .link-area {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+}
+
+#header .link-area a {
+  display: block;
+  position: absolute;
+  top: 42px;
+  width: 36px;
+  height: 36px;
+  font-size: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#header .link-area .siteMap {
+  background-image: url(./images/ico-sitemap-white.png);
+}
+
+#header .link-area .search {
+  background-image: url(./images/ico-search-white.png);
+  left: 40px;
+}
+
+#header .link-area .timeTable {
+  background-image: url(./images/ico-schedule-white.png);
+  right: 40px;
+}
+
+#header .link-area .myMega {
+  background-image: url(./images/ico-mymega-white.png);
+  right: 0;
+}
+
+#header #gnb > ul > li > a {
+  display: block;
+  position: absolute;
+  top: 54px;
+  height: 38px;
+  text-indent: -9999px;
+  background-repeat: no-repeat;
+}
+
+#header #gnb > ul > li > a:hover + .gnb-depth2 {
+  display: block;
+}
+
+#header #gnb > ul {
+  position: relative;
+  width: 1100px;
+}
+
+#header #gnb .movie {
+  background-image: url(./images/gnb-txt-movie-white.png);
+  width: 31px;
+  left: 166px;
+}
+
+#header #gnb .reserve {
+  background-image: url(./images/gnb-txt-reserve-white.png);
+  width: 31px;
+  left: 256px;
+}
+
+#header #gnb .theater {
+  background-image: url(./images/gnb-txt-theater-white.png);
+  width: 31px;
+  left: 346px;
+}
+
+#header #gnb .event {
+  background-image: url(./images/gnb-txt-event-white.png);
+  width: 45px;
+  right: 347px;
+}
+
+#header #gnb .store {
+  background-image: url(./images/gnb-txt-store-white.png);
+  width: 45px;
+  right: 241px;
+}
+
+#header #gnb .benefit {
+  background-image: url(./images/gnb-txt-benefit-white.png);
+  width: 31px;
+  right: 150px;
+}
+
+#header #gnb .gnb-depth2 {
+  position: absolute;
+  top: 90px;
+  z-index: 10;
+  color: #fff;
+  font-size: 14px;
+  height: 40px;
+  padding: 10px;
+  display: none;
+}
+
+#header #gnb .gnb-depth2 ul li {
+  float: left;
+  margin-right: 10px;
+}
+
+#header #gnb .gnb-depth2.snb:hover {
+  display: block;
+}
+
+#header #gnb .gnb-depth2.movie-snb {
+  left: 80px;
+}
+
+#header #gnb .gnb-depth2.reserve-snb {
+  left: 150px;
+}
+
+#header #gnb .gnb-depth2.theater-snb {
+  left: 300px;
+}
+
+#header #gnb .gnb-depth2.event-snb {
+  right: 240px;
+}
+
+#header #gnb .gnb-depth2.benefit-snb {
+  right: 80px;
+}
+
+#header #gnb .gnb-depth2 ul li a:hover {
+  text-decoration: underline;
+}
+
+/* header END */
+
+/* main section01 */
+
+/* 배경 */
+
+#main #section01 .bg {
+  overflow: hidden;
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  min-width: 1100px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+#main #section01 .bg img {
+  display: block;
+  width: 100%;
+  filter: blur(15px);
+}
+
+#main #section01 .bg::before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(85, 63, 5, 1) 0%,
+    rgba(23, 17, 1, 0) 50%,
+    rgba(85, 63, 5, 1) 100%
+  );
+}
+
+#main #section01 .bg::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  background-color: rgba(3, 1, 21, 0.7);
+}
+
+#main #section01 .bg .bg-pattern {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  background: url(./images/bg-movie-detail-pattern.png) repeat 0 0;
+}
+
+/* 영화순위 */
+
+#main #section01 {
+  display: block;
+  position: relative;
+  min-height: 880px;
+  padding: 0 0 80px 0;
+  background: #222;
+}
+
+#main #section01 .cont-area {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: 1100px;
+  height: auto;
+  margin: 0 auto;
+  padding: 0 0 50px 0;
+  z-index: 3;
+}
+
+#main #section01 .cont-area .tab-sorting {
+  margin: 169px 0 20px 0;
+  text-align: center;
+}
+
+#main #section01 .cont-area .tab-sorting button {
+  position: relative;
+  display: inline-block;
+  border: 0;
+  margin: 0 18px;
+  padding: 0 0 5px 0;
+  background-color: transparent;
+  color: #aaa;
+  font-size: 16px;
+}
+
+#main #section01 .cont-area .tab-sorting button.on {
+  color: #fff;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+#main #section01 .cont-area .more-movie {
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 177px;
+  color: #aaa;
+  font-size: 15px;
+}
+
+#main #section01 .cont-area .moving-mouse {
+  position: relative;
+  width: 100%;
+  height: 24px;
+  margin: 30px 0 0 0;
+  text-align: center;
+}
+
+#main #section01 .cont-area .moving-mouse .iconset {
+  display: block;
+  position: absolute;
+  left: 50%;
+  margin: 0 0 0 -8px;
+  animation-name: mousemoving;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+.ico-more-cross.gray {
+  background: url(https://img.megabox.co.kr/static/pc/images/common/ico/ico-more-cross-gray.png);
+}
+
+.ico-more-cross {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+  margin-top: -4px;
+  vertical-align: middle;
+}
+
+#main #section01 .cont-area .main-movie-list ol li {
+  float: left;
+  width: 245px;
+  margin-left: 40px;
+}
+
+#main #section01 .cont-area .main-movie-list ol li:first-child {
+  margin: 0;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info {
+  display: block;
+  position: relative;
+  height: 352px;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info img.poster {
+  height: 352px;
+  border-radius: 5px;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info img {
+  transition: all 0.2s ease-in-out;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info:hover img {
+  opacity: 0.2;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info .movie-grade_box {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info .movie-grade.big {
+  width: 28px;
+  height: 28px;
+}
+
+#main
+  #section01
+  .cont-area
+  .main-movie-list
+  .movie-list-info
+  .movie-grade.big.age-all {
+  background-image: url(./images/ALL_56x56.png);
+  background-size: 28px 28px;
+}
+
+#main
+  #section01
+  .cont-area
+  .main-movie-list
+  .movie-list-info
+  .movie-grade.big.age-12 {
+  background-image: url(./images/12_56x56.png);
+  background-size: 28px 28px;
+}
+
+#main
+  #section01
+  .cont-area
+  .main-movie-list
+  .movie-list-info
+  .movie-grade.big.age-15 {
+  background-image: url(./images/15_56x56.png);
+  background-size: 28px 28px;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info:hover .rank {
+  opacity: 0.2;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info .rank {
+  position: absolute;
+  z-index: 1;
+  color: #fff;
+  padding: 10px 0 0 15px;
+  font-size: 2em;
+  font-weight: lighter;
+  font-style: italic;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info .wrap {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #fff;
+  padding: 25px;
+  font-size: 15px;
+  display: none;
+  transition: all 0.2s ease-in-out;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info:hover .wrap {
+  display: block;
+}
+
+#main #section01 .cont-area .main-movie-list .movie-list-info .wrap .summary {
+  line-height: 1.2;
+  height: 7.2em;
+  overflow: hidden;
+}
+
+/* 영화 좋아요 & 예매하기 */
+
+#main #section01 .cont-area .main-movie-list .btn-util {
+  margin-top: 8px;
+  position: relative;
+  padding-left: 85px;
+}
+
+#main
+  #section01
+  .cont-area
+  .main-movie-list
+  .btn-util
+  .btn-like
+  .ico-heart-toggle-gray {
+  background-image: url(./images/ico-heart-toggle-main.png);
+  width: 17px;
+  height: 15px;
+  vertical-align: middle;
+  margin: -1px 0 0 0;
+  background-repeat: no-repeat;
+  margin: 0 4px 0 0;
+}
+
+#main #section01 .cont-area .main-movie-list .btn-util .btn-like {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 80px;
+  height: 36px;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #000;
+}
+
+#main #section01 .cont-area .main-movie-list .btn-util .case {
+  height: 36px;
+  color: #fff;
+  border-radius: 5px;
+}
+
+#main #section01 .cont-area .main-movie-list .btn-util .case .button {
+  display: block;
+  text-align: center;
+  line-height: 36px;
+  width: 100%;
+  background-color: #037b94;
+  border-radius: 4px;
+}
+
+#main #section01 .cont-area .serach-link {
+  overflow: hidden;
+  display: block;
+  height: 75px;
+  margin: 50px 0 0 0;
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 23px 0 0 0;
+}
+
+#main #section01 .cont-area .serach-link .cell:first-child {
+  border: none;
+}
+
+#main #section01 .cont-area .serach-link .cell {
+  float: left;
+  width: 25%;
+  color: #fff;
+  text-align: center;
+  border-left: 1px solid #423e3e;
+}
+
+#main #section01 .cont-area .serach-link .search {
+  border-bottom: 1px solid #423e3e;
+  position: relative;
+  display: inline-block;
+  width: 200px;
+  height: 30px;
+}
+
+#main #section01 .cont-area .serach-link .search .input-text {
+  background: transparent;
+  border: 0;
+  color: #fff;
+  line-height: 25px;
+  font-size: 16px;
+}
+
+#main #section01 .cont-area .serach-link .search .btn {
+  display: block;
+  width: 30px;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: 0;
+  font-size: 0;
+  background-color: transparent;
+}
+
+#main #section01 .cont-area .serach-link .search .btn .ico-search {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  background-image: url(./images/ico-search-white.png);
+  vertical-align: middle;
+}
+
+#main #section01 .cont-area .serach-link .schedule {
+  display: inline-block;
+  width: 24px;
+  height: 26px;
+  background-image: url(./images/ico-schedule-main.png);
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+#main #section01 .cont-area .serach-link .boxOffice {
+  display: inline-block;
+  width: 26px;
+  height: 24px;
+  background-image: url(./images/ico-boxoffice-main.png);
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+#main #section01 .cont-area .serach-link .quickReserve {
+  display: inline-block;
+  width: 29px;
+  height: 25px;
+  background-image: url(./images/ico-quick-reserve-main.png);
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+/* main section01 END */
+
+/* main section02 */
+
+/* 배경 */
+
+#main #section02.main-benefit {
+  overflow: hidden;
+  position: relative;
+  padding: 0 0 100px 0;
+}
+
+#main #section02.main-benefit:before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 513px;
+  bottom: 0;
+  background-color: #503396;
+}
+
+#main #section02.main-benefit .wrap {
+  position: relative;
+  width: 1100px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* 헤드라인 */
+
+#main #section02.main-benefit .tit-util {
+  padding: 50px 0 0 0;
+}
+
+#main #section02.main-benefit .tit-util .tit {
+  float: left;
+}
+
+h2.tit {
+  font-weight: 400;
+  color: #351f66;
+  font-size: 2em;
+}
+
+#main #section02.main-benefit .tit-util .btn-more {
+  float: right;
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: url(https://img.megabox.co.kr/static/pc/images/common/btn/btn-more-cross-purple.png);
+  font-size: 0;
+  line-height: 0;
+  margin-top: 14px;
+}
+/* 혜택 슬라이드 */
+
+#main #section02.main-benefit .slider {
+  overflow: hidden;
+  position: relative;
+  width: 687px;
+  height: 325px;
+  background-color: #fff;
+}
+
+#main #section02.main-benefit .slider-view {
+  position: absolute;
+  height: 325px;
+  font-size: 0;
+  line-height: 0;
+}
+
+#main #section02.main-benefit .slider-view .cell {
+  width: 934px;
+  height: 325px;
+  position: absolute;
+  top: 0;
+}
+
+#main #section02.main-benefit .slider-view .cell .position {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#main #section02.main-benefit .slider-view .cell .position a {
+  display: block;
+}
+
+#main #section02.main-benefit .slider-view .cell .position .txt {
+  position: absolute;
+  left: 0;
+  transition: top 1s ease;
+}
+
+#main #section02.main-benefit .slider-view .cell .position .txt a {
+  width: 300px;
+  height: 230px;
+}
+
+#main #section02.main-benefit .slider-view .cell .position .txt a img {
+  min-width: 300px;
+  max-height: 230px;
+}
+
+#main #section02.main-benefit .slider-view .cell .position .bg {
+  position: absolute;
+  top: 0;
+  transition: left 1s ease;
+}
+
+#main #section02.main-benefit .slider .slider-control {
+  position: absolute;
+  left: 0;
+  bottom: 42px;
+}
+
+#main #section02.main-benefit .slider .slider-control .page {
+  float: left;
+  width: 190px;
+  height: 2px;
+  background-color: #ebebeb;
+  margin-top: 5px;
+}
+
+#main #section02.main-benefit .slider .slider-control .page span {
+  float: left;
+  height: 100%;
+}
+
+#main #section02.main-benefit .slider .slider-control .page .on {
+  background-color: #503396;
+}
+
+#main #section02.main-benefit .slider .slider-control .util {
+  float: left;
+  padding: 0 10px 0 15px;
+}
+
+#main #section02.main-benefit .slider .slider-control button {
+  float: left;
+  border: 0;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  font-size: 0;
+  line-height: 0;
+  height: 12px;
+  margin-left: 8px;
+}
+
+#main #section02.main-benefit .slider .slider-control .util .btn-prev {
+  width: 7px;
+  background-image: url(https://www.megabox.co.kr/static/pc/images/main/btn-benefit-slider-prev.png);
+}
+
+#main #section02.main-benefit .slider .slider-control .util .btn-next {
+  width: 7px;
+  background-image: url(https://www.megabox.co.kr/static/pc/images/main/btn-benefit-slider-next.png);
+}
+
+#main #section02.main-benefit .slider .slider-control .util .btn-play {
+  display: none;
+  width: 6px;
+  background-image: url(https://www.megabox.co.kr/static/pc/images/main/btn-benefit-slider-play.png);
+}
+
+#main #section02.main-benefit .slider .slider-control .util .btn-pause {
+  display: none;
+  width: 6px;
+  background-image: url(https://www.megabox.co.kr/static/pc/images/main/btn-benefit-slider-pause.png);
+}
+
+#main #section02.main-benefit .slider .slider-control .util .btn-play.on {
+  display: block;
+}
+
+#main #section02.main-benefit .slider .slider-control .util .btn-pause.on {
+  display: block;
+}
+
+#main #section02.main-benefit .slider .slider-control .page-count {
+  float: left;
+  line-height: 14px;
+  color: #444;
+  font-weight: 400;
+}
+
+/* 브랜드 광고 */
+
+#main #section02.main-benefit .brn-ad {
+  position: relative;
+  min-width: 1100px;
+}
+
+#main #section02.main-benefit .brn-ad .banner .size {
+  float: left;
+  width: 441px;
+  height: 204px;
+  font-size: 0;
+  line-height: 0;
+  margin-right: 20px;
+  box-shadow: 10px 10px 10px 0 rgba(0, 0, 0, 0.2);
+}
+
+#main #section02.main-benefit .brn-ad .banner img {
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+}
+
+#main #section02.main-benefit .brn-ad .banner .size.small {
+  width: 204px;
+  height: 204px;
+}
+
+#main #section02.main-benefit .brn-ad .ad-img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+#main #section02.main-benefit .brn-ad .ad-img img {
+  vertical-align: top;
+  border-radius: 5px;
+}
+
+/* 비로가기 */
+
+#main #section02.main-benefit .menu-link {
+  padding: 50px 0 0 0;
+  color: #fff;
+}
+
+#main #section02.main-benefit .menu-link .cell {
+  float: left;
+  width: 20%;
+  display: block;
+}
+
+#main #section02.main-benefit .menu-link .cell a {
+  display: block;
+  padding: 60px 0 0 0;
+  text-align: center;
+  background-repeat: no-repeat;
+  background-position: center 2px;
+}
+
+#main #section02.main-benefit .menu-link .cell.vip a {
+  background-image: url(./images/ico-vip-main.png);
+}
+
+#main #section02.main-benefit .menu-link .cell.membership a {
+  background-image: url(./images/ico-membership-main.png);
+}
+
+#main #section02.main-benefit .menu-link .cell.card a {
+  background-image: url(./images/ico-card-main.png);
+}
+
+#main #section02.main-benefit .menu-link .cell.event a {
+  background-image: url(./images/ico-event-main.png);
+}
+
+#main #section02.main-benefit .menu-link .cell.store a {
+  background-image: url(./images/ico-store-main.png);
+}
+
+/* main section02 END */
+
+/* main section03 */
+
+/* 헤드라인 */
+
+#main #section03 {
+  position: relative;
+  min-height: 840px;
+  background-color: #252451;
+}
+
+#main #section03 .wrap {
+  position: relative;
+  width: 1100px;
+  margin: 0 auto;
+}
+
+#main #section03 .wrap .tit-util {
+  padding: 50px 0 40px 0;
+}
+
+#main #section03 .wrap .tit-util h2 {
+  float: left;
+  color: #fff;
+  font-size: 2em;
+}
+
+#main #section03 .wrap .tit-util a {
+  float: right;
+  color: #aaa;
+  display: block;
+  padding-top: 10px;
+}
+
+/* 메인 큐레이션 */
+
+#main #section03 .wrap .curr-img {
+  position: absolute;
+  width: 100%;
+}
+
+#main #section03 .wrap .curr-img .bage.film {
+  background: url(./images/bg-bage-curation-classic.png) no-repeat 0 0;
+}
+
+#main #section03 .wrap .curr-img .bage {
+  position: absolute;
+  width: 123px;
+  height: 135px;
+  font-size: 0;
+  line-height: 0;
+  left: 0;
+  top: -10px;
+}
+
+#main #section03 .wrap .curr-img .img {
+  padding-left: 20px;
+}
+
+#main #section03 .wrap .curr-img .img a {
+  display: block;
+  width: 300px;
+  height: 430px;
+}
+
+#main #section03 .wrap .curr-img .img a img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+}
+
+#main #section03 .wrap .curr-img .btn-group {
+  width: 300px;
+  padding: 10px 0 0 0;
+  text-align: center;
+  margin: 0 0 0 20px;
+  font-size: 1.3em;
+}
+
+#main #section03 .wrap .curr-img .btn-group .left {
+  float: left;
+  width: calc(50% - 5px);
+}
+
+#main #section03 .wrap .curr-img .btn-group .left .button {
+  background-color: transparent;
+  border: 1px solid #fff;
+  border-radius: 4px;
+}
+
+#main #section03 .wrap .curr-img .btn-group .right {
+  float: right;
+  width: calc(50% - 5px);
+}
+
+#main #section03 .wrap .curr-img .btn-group .right .button {
+  background-color: #037b94;
+  border-radius: 4px;
+}
+
+#main #section03 .wrap .curr-img .btn-group .button {
+  display: block;
+  height: 50px;
+  line-height: 48px;
+  color: #fff;
+}
+
+#main #section03 .wrap .curr-img .info {
+  position: absolute;
+  left: 370px;
+  top: 0;
+  color: #fff;
+  width: calc(100% - 370px);
+}
+
+#main #section03 .wrap .curr-img .info .txt {
+  font-size: 1.3em;
+  padding-bottom: 10px;
+}
+
+#main #section03 .wrap .curr-img .info .tit {
+  font-size: 2.2em;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #474681;
+}
+
+#main #section03 .wrap .curr-img .info .summary {
+  padding-top: 20px;
+  line-height: 1.4;
+}
+
+/* 큐레이션 리스트 */
+
+#main #section03 .wrap .curr-img .list {
+  position: absolute;
+  left: 370px;
+  top: 324px;
+}
+
+#main #section03 .wrap .curr-img .list ul {
+  position: relative;
+  margin: 0 -10px;
+}
+
+#main #section03 .wrap .curr-img .list ul li {
+  float: left;
+  width: 25%;
+  padding: 0 8px;
+}
+
+#main #section03 .wrap .curr-img .list ul li a {
+  position: relative;
+  color: #fff;
+  text-align: center;
+}
+
+#main #section03 .wrap .curr-img .list ul li a .bage {
+  position: absolute;
+  left: 10px;
+  top: -5px;
+  display: block;
+  width: 35px;
+  height: 50px;
+  font-size: 0;
+  line-height: 0;
+  z-index: 3;
+  background-repeat: no-repeat;
+}
+
+#main #section03 .wrap .curr-img .list ul li a .bage.film {
+  background-image: url(./images/bg-bage-curation-film-m.png);
+}
+
+#main #section03 .wrap .curr-img .list ul li a .bage.classic {
+  background-image: url(./images/bg-bage-curation-classic-m.png);
+}
+
+#main #section03 .wrap .curr-img .list ul li .img {
+  padding: 0;
+  height: 224px;
+}
+
+#main #section03 .wrap .curr-img .list ul li .img img {
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+}
+
+#main #section03 .wrap .curr-img .list ul li a .tit {
+  white-space: nowrap;
+  overflow: hidden;
+  padding-top: 10px;
+}
+
+/* main section03 END */
+
+/* main section04 */
+
+/* 메가박스 스페셜 */
+
+#main #section04.main-info {
+  padding: 0 0 50px 0;
+}
+
+#main #section04.main-info h2.tit {
+  width: 1100px;
+  margin: 0 auto;
+  padding: 50px 0 40px 0;
+}
+
+#main #section04.main-info .info-special {
+  width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#main #section04.main-info .info-special a {
+  vertical-align: top;
+  font-size: 0;
+  line-height: 0;
+  display: inline-block;
+  width: 170px;
+  height: 170px;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  background-size: 170px 340px;
+  box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  margin: 0 0 0 16px;
+}
+
+#main #section04.main-info .info-special a:hover {
+  background-position: 0 -170px;
+}
+
+#main #section04.main-info .info-special .boutiq {
+  background-image: url(./images/bg-main-boutiq.png);
+}
+
+#main #section04.main-info .info-special .mx4d {
+  background-image: url(./images/bg-main-mx4d.png);
+}
+
+#main #section04.main-info .info-special .comfort {
+  background-image: url(./images/bg-main-comfort.png);
+}
+
+#main #section04.main-info .info-special .dolbyatmos {
+  background-image: url(./images/bg-main-dolbyatmos.png);
+}
+
+#main #section04.main-info .info-special .private {
+  background-image: url(./images/bg-main-private.png);
+}
+
+/* 공지 */
+
+#main #section04.main-info .info-notice {
+  margin-top: 50px;
+  border: 1px solid #e2e2e2;
+  border-width: 1px 0;
+}
+
+#main #section04.main-info .info-notice .wrap {
+  display: block;
+  width: 1100px;
+  position: relative;
+  margin: 0 auto;
+  padding: 0 175px 0 95px;
+}
+
+#main #section04.main-info .info-notice .wrap .tit {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+#main #section04.main-info .info-notice .wrap .link {
+  position: relative;
+}
+
+#main #section04.main-info .info-notice .wrap .link::before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: -20px;
+  top: 50%;
+  margin-top: -7px;
+  width: 1px;
+  height: 14px;
+  background-color: #e2e2e2;
+}
+
+#main #section04.main-info .info-notice .wrap .link a {
+  display: inline-block;
+}
+
+#main #section04.main-info .info-notice .wrap .link a strong {
+  color: #01738b;
+}
+
+#main #section04.main-info .info-notice .wrap .date {
+  position: absolute;
+  right: 95px;
+  top: 0;
+  color: #666;
+}
+
+#main #section04.main-info .info-notice .wrap .more {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 85px;
+  text-align: center;
+}
+
+#main #section04.main-info .info-notice .wrap .more::before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  margin-top: -7px;
+  width: 1px;
+  height: 14px;
+  background-color: #e2e2e2;
+}
+
+#main #section04.main-info .info-notice .wrap .more i {
+  margin-left: 5px;
+}
+
+#main #section04.main-info .info-notice .wrap > p {
+  height: 60px;
+  line-height: 60px;
+}
+
+#main #section04.main-info .info-notice a:hover {
+  text-decoration: underline;
+}
+
+/* 메가박스 고객안내 바로가기 */
+
+#main #section04.main-info .info-link {
+  width: 1100px;
+  padding: 50px 0;
+  margin: 0 auto;
+}
+
+#main #section04.main-info .info-link a:hover {
+  text-decoration: underline;
+}
+
+#main #section04.main-info .info-link .table {
+  display: table;
+  width: 100%;
+}
+
+#main #section04.main-info .info-link .table .cell {
+  display: table-cell;
+  width: 16.6%;
+  text-align: center;
+}
+
+#main #section04.main-info .info-link .iconset {
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 8px;
+}
+
+#main #section04.main-info .info-link .ico-main-customer {
+  width: 46px;
+  height: 46px;
+  background-image: url(./images/ico-main-customer.png);
+}
+
+#main #section04.main-info .info-link .ico-main-faq {
+  width: 50px;
+  height: 46px;
+  background-image: url(./images/ico-main-faq.png);
+}
+
+#main #section04.main-info .info-link .ico-main-qna {
+  width: 43px;
+  height: 43px;
+  background-image: url(./images/ico-main-qna.png);
+}
+
+#main #section04.main-info .info-link .ico-main-group {
+  width: 50px;
+  height: 38px;
+  background-image: url(./images/ico-main-group.png);
+}
+
+#main #section04.main-info .info-link .ico-main-lost {
+  width: 51px;
+  height: 39px;
+  background-image: url(./images/ico-main-lost.png);
+}
+
+#main #section04.main-info .info-link .ico-main-boutique {
+  width: 48px;
+  height: 40px;
+  background-image: url(./images/ico-main-boutique.png);
+}
+
+/* 푸터 */
+
+#footer {
+  position: relative;
+  height: 200px;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f8fa;
+  font-size: 13px;
+}
+
+#footer .footer-top {
+  width: 1100px;
+  margin: 0 auto;
+  padding: 30px 0;
+  color: #666;
+}
+
+#footer .inner-wrap::after,
+.inner-wrap::before {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+#footer .fnb {
+  float: left;
+}
+
+#footer .fnb li {
+  float: left;
+  margin-right: 14px;
+  line-height: 30px;
+}
+
+#footer .fnb li.privacy {
+  font-weight: 700;
+  color: #222;
+}
+
+#footer .footer-top .looking-theather {
+  overflow: hidden;
+  float: right;
+  display: block;
+  width: 106px;
+  height: 30px;
+  line-height: 28px;
+  text-align: center;
+  border: 1px solid #d8d9db;
+  border-radius: 30px;
+}
+
+#footer .footer-top .iconset {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+
+#footer .footer-top .ico-footer-search {
+  width: 15px;
+  height: 15px;
+  background-image: url(./images/ico-footer-search.png);
+}
+
+#footer .footer-top .fnb a:hover {
+  text-decoration: underline;
+}
+
+#footer .footer-bottom {
+  width: 1100px;
+  margin: 0 auto;
+  line-height: 1.5;
+  color: #444;
+}
+
+#footer .footer-bottom .ci {
+  overflow: hidden;
+  float: left;
+  margin-right: 20px;
+  width: 150px;
+  height: 50px;
+  text-indent: -9999px;
+  background: url(./images/logo-opacity.png);
+}
+
+#footer .footer-bottom .footer-info {
+  float: left;
+}
+
+#footer .footer-bottom address {
+  display: inline-block;
+}
+
+#footer .footer-bottom p {
+  display: inline-block;
+}
+
+#footer .footer-bottom p.copy {
+  display: block;
+}
+
+#footer .footer-bottom .footer-sns {
+  float: right;
+}
+
+#footer .footer-bottom .footer-sns a {
+  float: left;
+  display: block;
+  width: 32px;
+  height: 30px;
+  margin-left: 5px;
+  font-size: 0;
+  line-height: 0;
+}
+
+#footer .footer-bottom .footer-sns a i {
+  display: block;
+  width: 32px;
+  height: 30px;
+}
+
+#footer .footer-bottom .footer-sns .iconset {
+  background-repeat: no-repeat;
+  background-position: 0 0;
+}
+
+#footer .footer-bottom .footer-sns .ico-twitter {
+  background-image: url(./images/ico-twitter.png);
+}
+
+#footer .footer-bottom .footer-sns .ico-facebook {
+  background-image: url(./images/ico-facebook.png);
+}
+
+#footer .footer-bottom .footer-sns .ico-instagram {
+  background-image: url(./images/ico-instagram.png);
+}
+
+#footer .footer-bottom .footer-sns .ico-googleplay {
+  background-image: url(./images/ico-googleplay.png);
+}
+
+#footer .footer-bottom .footer-sns .ico-appstore {
+  background-image: url(./images/ico-appstore.png);
+}
+
+/* 기타 */
+
+.ico-arr-right-gray {
+  overflow: hidden;
+  width: 7px;
+  height: 12px;
+  background-image: url(./images/ico-arr-right-gray.png);
+}
+
+/* 스크롤 마우스 이미지 */
+
+@keyframes mousemoving {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes slidemove {
+  0% {
+    left: 450px;
+  }
+  100% {
+    left: 300px;
+  }
+}
